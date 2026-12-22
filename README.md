@@ -5,7 +5,7 @@
  <img alt="copyright tenor , pikaole" align="right" width="210" src="https://c.tenor.com/BNMsRxRtCmkAAAAC/yay-happy.gif?raw=true">
 <!-- </div> -->
 
-<h2 align="left">Hi there 👋 </h2>
+<h3 align="left">Hi there 👋 </h3>
 <h3 align="left">I am Febriansyah, a part of associated researcher and a software developer</h3>
 <h3 align="left">Nice to meet you ~!</h3>
 <p ><a href="https://lapras.com/public/DZD1FDC" target="_blank" rel="noopener noreferrer"><img alt="zegveldのLAPRASでのスコアは次の通りです: 技術力
